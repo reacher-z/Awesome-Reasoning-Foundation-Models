@@ -1682,6 +1682,11 @@ Language Models
 
 #### 3.7.x Benchmarks, Datasets, and Metrics
 
+- `2026/11` | `LongBanana` | [LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis](https://arxiv.org/abs/2611.06856)
+\-
+[[Code](https://github.com/TIGER-AI-Lab/LongBanana)]
+[[Project](https://www.long-banana.com/)]
+
 - `2023/06` | `LVLM-eHub` | [LVLM-eHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models](https://arxiv.org/abs/2306.09265)
 \-
 
