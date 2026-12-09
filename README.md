@@ -2466,6 +2466,10 @@ Large Language Models Encode Clinical Knowledge <br>
 
 #### 4.2.1 Data
 
+- `2026/07` | `FIM-Midtraining` | [Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models](https://arxiv.org/abs/2607.12463)
+\-
+[[Code](https://github.com/TIGER-AI-Lab/FIM-Midtraining)]
+
 - `2023/09` | `MetaMath` | [MetaMath: Bootstrap Your Own Mathematical Questions for Large Language Models](https://arxiv.org/abs/2309.12284)
 \-
 
