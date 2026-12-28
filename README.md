@@ -2249,6 +2249,10 @@ Large Language Models Encode Clinical Knowledge <br>
 
 ##### a. Data - Text
 
+- `2026/07` | `FIM-Midtraining` | [Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models](https://arxiv.org/abs/2607.12463)
+\-
+[[Code](https://github.com/TIGER-AI-Lab/FIM-Midtraining)]
+
 - `2023/07` | `peS2o` | peS2o (Pretraining Efficiently on S2ORC) Dataset
 \-
 [[Code](https://github.com/allenai/pes2o)]
